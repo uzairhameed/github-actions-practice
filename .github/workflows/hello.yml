@@ -1,0 +1,26 @@
+# Workflow
+name: Hello
+
+# On tell when the workflow should run
+on:
+  workflow_dispatch: 
+  
+
+# Jobs tell what the workflow should do, there can be one or more than one job, hence we write jobs
+# jobs is an object so need indention
+jobs:
+  # 1st Job
+  say-hello:
+    # Creates an Ephermal COntainer with Ubuntu running
+    runs-on: ubuntu-latest
+    # That ephermal container will have steps to execute, hence name those steps and use run, run has the commands
+    steps:
+       - name: Say hello
+         run: echo "Hello WORLD"
+# Should be inside the workflow
+
+# Steps
+# Should be inside the job
+
+# Actions
+# Should be inside the Steps
